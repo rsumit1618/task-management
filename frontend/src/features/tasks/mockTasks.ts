@@ -1,0 +1,48 @@
+import type { Task } from './types';
+
+export const tasks: Task[] = [
+  {
+    id: '1',
+    title: 'Finalize API permission model',
+    description: 'Review ownership checks for project-scoped task access.',
+    status: 'in_progress',
+    priority: 'high',
+    due_at: new Date().toISOString(),
+    project_id: 'backend-platform',
+    assignee_id: 'sumit',
+    created_by_id: 'sumit',
+  },
+  {
+    id: '2',
+    title: 'Design onboarding empty states',
+    description: 'Create focused screens for first project and first task flows.',
+    status: 'todo',
+    priority: 'medium',
+    due_at: new Date().toISOString(),
+    project_id: 'product-ui',
+    assignee_id: 'anika',
+    created_by_id: 'sumit',
+  },
+  {
+    id: '3',
+    title: 'Ship migration baseline',
+    description: 'Generate initial Alembic revision and validate local compose startup.',
+    status: 'done',
+    priority: 'medium',
+    due_at: new Date().toISOString(),
+    project_id: 'backend-platform',
+    assignee_id: 'rahul',
+    created_by_id: 'sumit',
+  },
+  {
+    id: '4',
+    title: 'Add dashboard filters',
+    description: 'Support status, priority, and project filtering in the task board.',
+    status: 'todo',
+    priority: 'low',
+    due_at: new Date().toISOString(),
+    project_id: 'product-ui',
+    assignee_id: 'maya',
+    created_by_id: 'sumit',
+  },
+];
